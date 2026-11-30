@@ -115,11 +115,11 @@
 ## Recent Activity
 
 <!-- START:recent-activity -->
+- Nov 30, 2026: Starred [ACoci86/terrahour](https://github.com/ACoci86/terrahour).
+- Nov 30, 2026: Starred [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global).
+- Nov 30, 2026: Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX).
 - Nov 27, 2026: Starred [RafJansen-AI/cold-waters-mp](https://github.com/RafJansen-AI/cold-waters-mp).
 - Nov 26, 2026: Starred [YD1RUH/Game_SIGINT](https://github.com/YD1RUH/Game_SIGINT).
-- Nov 26, 2026: Starred [omacom/omarchy-mac-installer](https://github.com/omacom/omarchy-mac-installer).
-- Nov 26, 2026: Starred [orbat-mapper/orbat-mapper](https://github.com/orbat-mapper/orbat-mapper).
-- Nov 24, 2026: Starred [shirudo-dev/shirudo](https://github.com/shirudo-dev/shirudo).
 <!-- END:recent-activity -->
 
 ---
