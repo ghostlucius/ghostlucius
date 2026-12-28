@@ -119,7 +119,6 @@
 - Nov 30, 2026: Starred [ACoci86/terrahour](https://github.com/ACoci86/terrahour).
 - Nov 30, 2026: Starred [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global).
 - Nov 30, 2026: Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX).
-- Nov 27, 2026: Starred [RafJansen-AI/cold-waters-mp](https://github.com/RafJansen-AI/cold-waters-mp).
 <!-- END:recent-activity -->
 
 ---
