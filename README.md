@@ -116,9 +116,6 @@
 
 <!-- START:recent-activity -->
 - Dec 18, 2026: Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack).
-- Nov 30, 2026: Starred [ACoci86/terrahour](https://github.com/ACoci86/terrahour).
-- Nov 30, 2026: Starred [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global).
-- Nov 30, 2026: Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX).
 <!-- END:recent-activity -->
 
 ---
